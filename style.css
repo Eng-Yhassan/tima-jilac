@@ -1,0 +1,660 @@
+@import url('https://fonts.googleapis.com/css2?family=Anybody:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+     font-family: "Anybody", sans-serif;
+     background-color: #FFFFFF;
+}
+.container {
+    width: min(90%, 1120px);
+    margin-inline: auto;
+}
+
+
+img{
+    max-width: 100%;
+}
+
+header {
+    background-color: #FAFAFA;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    height: 4.5rem;
+    width: 100%;
+    position: fixed;
+    top: 0;
+}
+
+header .desktop-menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+header .desktop-menu span {
+    color: #ED563B;
+}
+
+
+header .desktop-menu .menus-link {
+    display: flex;
+    justify-content: center ;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+}
+
+
+
+header .desktop-menu .menus-link a{
+    text-decoration: none;
+    color: black;
+    font-size: 1rem;
+    text-transform: uppercase;
+   
+}
+
+header .desktop-menu .btn{
+    border: none;
+    background-color: #ED563B;
+    padding: 13px 20px;
+    color: white;
+
+}
+
+
+header .mobile-menu span {
+    color: #ED563B;
+}
+
+header .mobile-menu {
+    display: none;
+}
+
+header .mobile-menu .menus-link {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    list-style: none;
+}
+header .mobile-menu .menus-link a{
+    text-decoration: none;
+    color: black;
+    font-size: 1rem;
+    text-transform: uppercase;
+}
+
+
+
+header .mobile-menu .btn{
+    border: none;
+    background-color: #ED563B;
+    width: 90%;
+    padding: 13px 120px;
+    color: white;
+    font-size: 1rem;
+}
+
+.humberger {
+    display: none;
+
+    
+}
+
+/* Hero / Home Section */
+.home {
+    background:
+        linear-gradient(rgba(29, 0, 84, 0.7), rgba(15, 0, 110, 0.3)),
+        url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D");
+
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 100vh;
+}
+
+.home .container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+    gap: 10px;
+    align-items: center;
+    min-height: 90vh;
+    text-transform: uppercase;
+}
+
+.home .container h1{
+    font-size: 5rem;
+}
+
+.home .container span{
+    color: #ED563B;
+}
+
+.home .container .home-btn {
+    border: none;
+    background-color: #ED563B;
+    padding: 13px 20px;
+    color: white;
+    font-size: 1.2rem;
+}
+
+/* About and Program section  */
+.About-section .about-info{
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    /* justify-content: center; */
+    align-items: center;
+    /* text-align: center; */
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+.About-section .about-info .info1 {
+    text-align: center;
+}
+
+.About-section .about-info .info1 h2{
+    text-transform: uppercase;
+}
+.About-section .about-info .info1 img{
+    width: 30px;
+    margin-block: 20px;
+}
+.About-section .about-info .info1 span{
+    color: #ED563B;
+}
+
+.About-section .about-info .info1 p{
+    font-size: 1rem;
+    color: rgba(79, 75, 75,0.8);
+}
+
+.info2-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 2rem;
+}
+
+.info2-grid .boxes {
+    display: flex;
+    gap: 20px;
+}
+.info2-grid .boxes .boxes_content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 400px;
+}
+.info2-grid .boxes .boxes_content a{
+    color: #ED563B;
+    font-size: 14px;
+}
+
+.info2-grid .boxes .boxes_content p{
+     font-size: 1rem;
+    color: rgba(79, 75, 75,0.8);
+}
+
+
+.info2-grid .boxes img{
+   width: 100px;
+   height: 100px;
+}
+
+
+
+/* Begin section */
+.begin {
+    background:
+        linear-gradient(rgba(29, 0, 84, 0.3), rgba(15, 0, 110, 0.3)),
+        url("https://templatemo.com/templates/templatemo_548_training_studio/assets/images/cta-bg.jpg");
+
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 30%;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+.begin .container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+    gap: 10px;
+    align-items: center;
+    min-height: 80vh;
+    text-transform: uppercase;
+}
+
+.begin .container h3{
+    font-size: 2rem;
+}
+
+.begin .container span{
+    color: #ED563B;
+}
+
+.begin .container .begin-btn {
+    border: none;
+    background-color: #ED563B;
+    padding: 13px 20px;
+    color: white;
+    font-size: 1.2rem;
+}
+
+/* Classes section */
+.classes-section .classes-info .info1 {
+    text-align: center;
+}
+
+.classes-section .classes-info .info1 h2{
+    text-transform: uppercase;
+}
+.classes-section .classes-info .info1 img{
+    width: 30px;
+    margin-block: 20px;
+}
+.classes-section .classes-info .info1 span{
+    color: #ED563B;
+}
+
+.classes-section .classes-info .info1 p{
+    font-size: 1rem;
+    color: rgba(79, 75, 75,0.8);
+}
+
+.classes-section .classes-info {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    align-items: center;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+
+
+
+.classes-grid .gridboxes .gridinfo1{
+   color: #ED563B;
+   background-color: #FAFAFA;
+   box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+   padding: 35px 12px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 20px;
+}
+
+.classes-grid .gridboxes .gridinfo1 i {
+    font-size: 3rem;
+}
+
+.classes-grid .gridboxes .leftgrid button{
+    background-color: #ED563B;
+    color: white;
+    width: 100%;
+    padding:12px 20px;
+    font-size: 1.2rem;
+    border: none;
+}
+.classes-grid .gridboxes .leftgrid{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.gridinfo2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    /* gap: 13px; */
+    
+}
+
+.gridinfo2 button{
+    border: none;
+    background-color: #ED563B;
+    padding: 13px 20px;
+    color: white;
+    width: 200px;
+}
+
+
+
+
+.gridinfo2 p {
+    font-size: 1rem;
+    color: rgba(79, 75, 75,0.8);
+}
+
+
+
+.classes-grid .gridboxes {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+}
+
+
+
+/* Classes Schedule */
+
+.Classes-Schedule .schedule-info .schedule-title {
+    text-align: center;
+}
+
+.Classes-Schedule .schedule-info .schedule-title h2{
+    text-transform: uppercase;
+    color: white;
+    margin-top: 20px;
+}
+.Classes-Schedule .schedule-info .schedule-title img{
+    width: 30px;
+    margin-block: 28px;
+}
+.Classes-Schedule .schedule-info .schedule-title span{
+    color: #ED563B;
+}
+
+.Classes-Schedule .schedule-info .schedule-title p{
+    font-size: 0.7rem;
+    color: rgba(255, 255, 255, 1);
+}
+
+.Classes-Schedule .schedule-info .schedule-tableinfo .days {
+    text-align: center;
+    color: white;
+    margin-block: 29px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 19px;
+}
+
+.Classes-Schedule .schedule-info .schedule-tableinfo {
+    display: flex;
+    flex-direction: column;
+}
+
+.Classes-Schedule {
+    background:
+        linear-gradient(rgba(29, 0, 84, 0.3), rgba(15, 0, 110, 0.3)),
+        url("https://templatemo.com/templates/templatemo_548_training_studio/assets/images/schedule-bg.jpg");
+
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    margin-top: 10px;
+    margin-bottom: 30px;
+    padding: 20px;
+}
+
+table {
+    border-collapse: collapse;
+    border: 1px solid white;
+    color: white;
+    margin-top: 20px;
+}
+
+table tr td {
+    padding: 20px ;
+    text-align: center;
+}
+
+
+
+/* Expert Trainers */
+.Expert-Trainers .Expert-info .Expert-title {
+    text-align: center;
+}
+
+.Expert-Trainers .Expert-info .Expert-title h2{
+    text-transform: uppercase;
+    margin-top: 20px;
+}
+.Expert-Trainers .Expert-info .Expert-title img{
+    width: 30px;
+    margin-block: 28px;
+}
+.Expert-Trainers .Expert-info .Expert-title span{
+    color: #ED563B;
+}
+
+.Expert-Trainers .Expert-info .Expert-title p{
+    font-size: 1rem;
+    color: rgba(54, 52, 52,0.8);
+}
+
+.Expert-Trainers .Expert-info .Expert-boxes .boxes{
+    width: 320px;
+    padding: 10px 40px;
+    background-color: #FAFAFA;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    border-radius: 10px;
+    margin-block: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.Expert-Trainers .Expert-info .Expert-boxes .boxes img{
+    width: 280px;
+}
+
+.Expert-Trainers .Expert-info .Expert-boxes .boxes h5{
+    color: #ED563B;
+}
+
+.Expert-Trainers .Expert-info .Expert-boxes .boxes p{
+    font-size: 1rem;
+    color: rgba(54, 52, 52,0.8);
+}
+.Expert-Trainers .Expert-info .Expert-boxes .boxes .icons{
+    display: flex;
+    gap: 10px;
+    color: rgb(1, 1, 31);
+    font-size: 0.8rem;
+    margin-block: 1rem;
+}
+
+.Expert-Trainers .Expert-info .Expert-boxes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    margin-block: 10px;
+
+}
+
+
+/* contact */
+
+.contact {
+    display: flex;
+    flex-wrap: wrap;
+    /* justify-content: space-between; */
+    margin-block: 20px;
+}
+
+.contact-info {
+    background-color: #ED563B;
+    width: 949px;
+    padding: 30px 0px;
+     background:
+        linear-gradient(rgba(29, 0, 84, 0.3), rgba(15, 0, 110, 0.3)),
+        url("https://templatemo.com/templates/templatemo_548_training_studio/assets/images/contact-bg.jpg");
+
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    /* width: 100%; */
+    /* margin-top: 10px; */
+    /* margin-bottom: 30px; */
+    /* padding: 20px; */
+}
+
+
+
+.contact-info .form {
+    padding: 30px 40px;
+    background-color: #FAFAFA;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+
+}
+
+.contact-info form input{
+    border: 1px solid gray;
+    background-color: transparent;
+    padding: 10px;
+}
+
+.contact-info form #subject{
+    width: 98%;
+}
+.contact-info form #name{
+    width: 375px;
+}
+.contact-info form #email{
+    width: 375px;
+}
+.contact-info form #message{
+    width: 98%;
+    resize: none;
+}
+.contact-info form button {
+    border: none;
+    background-color: #ED563B;
+    padding: 13px 20px;
+    color: white;
+}
+
+footer {
+    text-align: center;
+    margin-block: 20px;
+}
+
+footer span {
+    color: #ED563B;
+}
+
+/* Tablet and mobile */
+
+@media(max-width:768px) {
+   header .desktop-menu {
+    display: none;
+   }
+
+   header .mobile-menu {
+    display: block;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    margin: 10px;
+   }
+
+  .humberger {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: absolute;
+        top: 2.6%;
+        right: 10%;
+        color: #ED563B;
+        font-size: 30px;
+    }
+
+
+   header .mobile-menu .menu-btn {
+       background-color: #fffbf7;
+       box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+       display: flex;
+       gap: 20px;
+       text-align: center;
+       flex-direction: column;
+       justify-content: center;
+       align-items: center;
+       width: 90%;
+       padding: 10px;
+       position: absolute;
+       top: 50%;
+       transform: translatey(120%);
+       transition: transform 0.5 ease-in-out;
+    }
+    
+    header .mobile-menu .menu-btn[data-visible="true"]{
+         transform: translatey(0%);
+    }
+    header .mobile-menu .menu-btn[data-visible="false"]{
+         transform: translatey(-180%);
+    }
+    .humberger i[data-visible="true"]{
+        display: block;
+    }
+    .humberger i[data-visible="false"]{
+        display: none;
+    }
+
+    /* Hero / Home Section */
+    .home {
+        text-align: center;
+        
+    }
+    .home .container h1{
+    font-size: 2.3rem;
+    }
+
+    .home .container .home-btn {
+    font-size: 0.8rem;
+    }
+ 
+    
+    /* About and Program section  */
+
+    .info2-grid {
+    grid-template-columns: repeat(1,1fr);
+    gap: 2rem;
+    }
+
+    .About-section .about-info .info1 p{
+        font-size: 0.8rem;
+    }
+    .info2-grid .boxes .boxes_content p{
+     font-size: 0.8rem;
+    }
+    .info2-grid .boxes .boxes_content { 
+        flex: 1;
+    }
+    .About-section .about-info{
+        justify-content: right;
+    }
+
+    /* Classes section */
+    
+    .classes-grid .gridboxes {
+        grid-template-columns: 1fr;
+    }
+
+
+    
+    /* Contact  */
+    .contact-info form #name{
+        width: 98%;
+        margin-bottom: 14px;
+    }
+    .contact-info form #email{
+        width: 98%;
+    }
+}
